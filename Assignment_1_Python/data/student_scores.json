@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "name": "Alice Johnson",
+      "scores": [88, 92, 85, 90]
+    },
+    {
+      "name": "Bob Smith",
+      "scores": [76, 81, null, 79]
+    },
+    {
+      "name": "Charlie Davis",
+      "scores": [94, 89, 96, 91]
+    },
+    {
+      "name": "Diana Patel",
+      "scores": [68, 74, "absent", 72]
+    },
+    {
+      "name": "Ethan Chen",
+      "scores": [83, 87, 80, 86]
+    },
+    {
+      "name": "Fiona Garcia",
+      "scores": [91, 95, 88, 93]
+    }
+  ]
+}
