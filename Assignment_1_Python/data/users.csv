@@ -1,0 +1,12 @@
+name,email
+Alice Johnson,alice.johnson@example.com
+Bob Smith,bob.smith@example.com
+Charlie Davis,charlie.davis@company.org
+Diana Patel,diana.patel@university.edu
+Ethan Chen,ethan.chen@security.io
+Alice Duplicate,ALICE.JOHNSON@example.com
+Invalid Email User,not-an-email
+,missing.name@example.com
+Missing Email,
+Malformed Extra,malformed@example.com,extra_column
+OnlyOneColumnRow

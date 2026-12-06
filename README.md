@@ -73,3 +73,36 @@ The client will:
 2. Ignore any missing or invalid score entries (printing clear warnings) and compute each student's average score.
 3. Generate and save the bar chart at `Assignment_1_Python/charts/student_average_scores.png`.
 
+---
+
+## Assignment 1 — Task 3: CSV Data Import to Database
+
+This task reads user records (`name`, `email`) from `Assignment_1_Python/data/users.csv` using Python's built-in `csv` module, validates required fields and email format, inserts unique valid records into `Assignment_1_Python/database/users.db` using parameterized SQL queries, and displays the inserted records along with a summary of accepted and rejected rows.
+
+### Setup
+
+Task 3 uses only Python's standard library (`csv`, `sqlite3`, `re`, `pathlib`, `argparse`, `unittest`), so no additional packages beyond `requirements.txt` are needed.
+
+### 1. Execute the CSV Import Script
+
+From the repository root (`AccuKnox_AI_Security_Assignment`):
+
+```bash
+python Assignment_1_Python/task3_csv_import.py
+```
+
+Optional flags:
+
+```bash
+python Assignment_1_Python/task3_csv_import.py --csv path/to/users.csv --db path/to/users.db
+```
+
+The script automatically creates `Assignment_1_Python/database/users.db` and the `users` table (with a `UNIQUE COLLATE NOCASE` constraint on `email`) if they do not exist, rejects missing/malformed/invalid/duplicate rows with clear reasons, and prints the import summary.
+
+### 2. Run the Unit Tests
+
+```bash
+python -m unittest discover -s Assignment_1_Python/tests -v
+```
+
+
